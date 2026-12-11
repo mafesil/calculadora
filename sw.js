@@ -1,5 +1,5 @@
 // Mantém o app funcionando sem internet. Ao alterar arquivos, troque a versão abaixo.
-const VERSAO = 'calc-campo-v1';
+const VERSAO = 'calc-campo-v2';
 const ARQUIVOS = [
   './', 'index.html', 'manifest.webmanifest',
   'icons/favicon.svg', 'icons/favicon-32.png', 'icons/apple-touch-icon.png',
